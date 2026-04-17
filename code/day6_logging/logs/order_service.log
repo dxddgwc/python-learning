@@ -1,0 +1,5 @@
+2026-01-13 14:33:30,375 | INFO | __main__ | run.py:8 | service started
+2026-01-13 14:39:41,022 | INFO | __main__ | run.py:8 | service started
+2026-01-13 14:39:50,310 | INFO | __main__ | run.py:8 | service started22
+2026-01-13 14:52:37,441 | INFO | __main__ | main.py:10 | create order start: 1
+2026-01-13 14:52:37,441 | INFO | __main__ | main.py:14 | create order success: 1

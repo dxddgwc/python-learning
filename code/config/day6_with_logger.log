@@ -1,0 +1,4 @@
+2026-01-13 12:15:06,088 INFO [TIMER][OK] service.call cost=205.13 ms
+2026-01-13 12:17:18,230 INFO [TIMER][OK] db.query cost=105.05 ms
+2026-01-13 12:17:18,437 INFO [TIMER][OK] service.call cost=205.13 ms
+2026-01-13 12:17:18,437 INFO [TIMER][OK] service.call cost=205.13 ms
